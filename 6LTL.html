@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="content">
+        <p>You force a corporate takeover. All your employees that actually care about life hate you. The others are just, you know, there, doing work. They’re all mad about lower wages. They try to strike but then realise they have nothing to eat without money. </p>
+
+    
+        <button id="generate">Roll the dice</button>
+<span id="result">—</span>
+<span id="tag"></span>
+
+<script>
+  function randomInt(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+  }
+
+  document.getElementById("generate").addEventListener("click", () => {
+    const number = randomInt(1, 6);
+    document.getElementById("result").textContent = number;
+    const link = document.createElement("a");
+  link.href = number > 3 ? "8FML.html" : "7LML.html";
+  link.textContent = "Continue";
+  document.getElementById("tag").replaceChildren(link);
+  });
+   
+
+  
+
+  
+</script>
+    
+        
+            
+
+<p><a href=""></a></p>
+    </main>
+<div class ="deforest"></div>
+
+</body>
+</html>

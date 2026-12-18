@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="content">
+        <p>
+            Napoleon: “So… you're just gonna do nothing?? Okay, I guess, bye.”
+
+</p>
+<script>
+    const past = sessionStorage.getItem("history");
+const main = document.querySelector("main");
+
+let destination = "3CMM.html"
+
+if (past === "capcom") {
+  destination = "3LMM.html";
+} 
+
+  const link = document.createElement("a");
+  link.href = destination;
+  link.textContent = "Continue";
+  main.append(link);
+
+
+
+</script>
+
+    </main>
+<div class ="farmhouseimage-area"></div>
+</body>
+</html>
